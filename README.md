@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hi there! 👋 I'm Vyshnavi P R
 
-<!--
-**vyshnavi-pr/vyshnavi-pr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Senior Data Analyst with 3+ years of experience in data analytics, pricing analytics, and business intelligence.
 
-Here are some ideas to get you started:
+I'm passionate about transforming data into actionable insights and continuously expanding my skills in Machine Learning, Deep Learning, NLP, and Large Language Models.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👩‍💻 About Me
+
+- 📊 Senior Data Analyst
+- 🎓 Integrated M.Sc. in Mathematics with Minor in Data Science
+- 🐍 Python | SQL | Snowflake
+- 📈 Machine Learning Enthusiast
+- 🤖 Currently learning AI, Deep Learning & LLMs
+
+---
+
+## 🛠️ Tech Stack
+
+### Programming
+- Python
+- SQL
+
+### Data Analysis
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+
+### Databases & Cloud
+- Snowflake
+- Snowpark
+
+### Machine Learning
+- Regression
+- Classification
+- Clustering
+- Time Series Forecasting
+
+### Tools
+- Git
+- GitHub
+- VS Code
+- Jupyter Notebook
+
+---
+
+## 📫 Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/vyshnavi-p-r
